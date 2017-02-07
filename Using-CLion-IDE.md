@@ -16,7 +16,7 @@ If you're publishing on git, add `CMakeLists.txt`, `.idea/`, and `cmake-build-de
 If you completed setup properly, your CLion window will look something like the following:
 ![](http://i.imgur.com/KvrRKYB.png)
 
-To run a build, go up to the top right corner where it says "Build All" and change it to "<binary name>_build" (or "<binary name>_deploy" for a deploy). DO NOT SELECT "fake_<binary name>". Fakes are used to trick cmake into seeing our project as a native project (therefore doing code completion and such). 
+To run a build, go up to the top right corner where it says "Build All" and change it to `<binary name>_build` (or `<binary name>_deploy` for a deploy). DO NOT SELECT `fake_<binary name>`. Fakes are used to trick cmake into seeing our project as a native project (therefore doing code completion and such). 
 
 Click the "build" button to the left of the selection box (the green 'down' arrow with a bunch of 1's and 0's on the side). Do not click Run (green play button) or Debug (green ladybug), as they will prompt you for an executable (which we don't have since we're cross-compiling). 
 
