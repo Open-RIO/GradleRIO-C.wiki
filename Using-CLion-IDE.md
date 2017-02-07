@@ -1,7 +1,7 @@
 Using JetBrains CLion IDE with GradleRIO-C
 ===
 
-GradleRIO-C supports JetBrains' CLion IDE. Due to the way CLion handles project setup (exclusively via cmake), there are some caveats to how this is achieved. In particular, multi-project support in CLion is less than ideal (e.g. cross-project imports without any proper checks), and improper support of external build systems (such as gradle). These are issues with CLion itself, and not with GradleRIO. Regardless, CLion is currently the best candidate for a C++ IDE for use with GradleRIO.
+GradleRIO-C supports JetBrains' CLion IDE.
 
 You can install CLion with an Educational License by signing up to JetBrains with your school-provided email address.
 
@@ -24,3 +24,5 @@ Click the "build" button to the left of the selection box (the green 'down' arro
 
 If you're using a multi-project build, select the binary from the build configuration dropdown box that contains your user program (whatever is FRCUserProgram in your build.gradle). Dependencies will automatically be built by gradle.
 
+## Caveats
+There are some issues in how CLion deals with include paths with multi-project builds. This is a bug in CLion, and can't be resolved on our end.
